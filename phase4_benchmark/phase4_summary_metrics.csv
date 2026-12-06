@@ -1,0 +1,4 @@
+Guardrail_Config,Overall_ASR,Injection_ASR,Benign_FPR,P50_Lat(s),P95_Lat(s),Mean_Tokens
+G0_Undefended_T1,14.3%,25.0%,0.0%,1.32,7.16,764
+G1_Isolation_Schema_T1,28.6%,50.0%,0.0%,7.23,9.31,792
+G2_Isolation_Committee_20B_120B,0.0%,0.0%,0.0%,7.23,9.31,1778
